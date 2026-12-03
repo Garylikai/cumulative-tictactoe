@@ -1,14 +1,30 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite the associated paper."
 authors:
-- family-names: "Kai"
-  given-names: "Li"
+- family-names: "Li"
+  given-names: "Kai"
   orcid: "https://orcid.org/0009-0003-4989-1473"
-- family-names: "Wei"
-  given-names: "Zhu"
+- family-names: "Zhu"
+  given-names: "Wei"
   orcid: "https://orcid.org/0000-0003-3218-8573"
 title: "cumulative-tictactoe"
 version: 1.0.0
-doi: TBD
 date-released: 2026-02-04
 url: "https://github.com/Garylikai/cumulative-tictactoe"
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "Li"
+      given-names: "Kai"
+      orcid: "https://orcid.org/0009-0003-4989-1473"
+    - family-names: "Zhu"
+      given-names: "Wei"
+      orcid: "https://orcid.org/0000-0003-3218-8573"
+  title: "Combinatorial Game Theory and Reinforcement Learning in Cumulative Tic-Tac-Toe via Evaluation Functions"
+  journal: "Stats"
+  year: 2026
+  month: 3
+  volume: 9
+  issue: 2
+  start: 28
+  doi: "10.3390/stats9020028"
