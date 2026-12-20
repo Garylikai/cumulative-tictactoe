@@ -1,9 +1,11 @@
 # cumulative-tictactoe
 
-Official implementation for the manuscript **"Combinatorial Game Theory and Reinforcement Learning in Cumulative Tic-Tac-Toe via Evaluation Functions"**.  
-Contains the game engine, TD-learning agents, and scripts used for statistical reproduction.
+Official implementation for [Combinatorial Game Theory and Reinforcement Learning in Cumulative Tic-Tac-Toe via Evaluation Functions](https://doi.org/10.3390/stats9020028).
 
-This repository contains:
+Kai Li and Wei Zhu. *Stats*, 9(2), Article 28, 2026. Both authors are corresponding authors.
+
+## Repository contents
+
 - `cumulative_tictactoe_core.py` — game engine, `State`, `Judger`, `Player` (TD), and `HumanPlayer`.
 - `cumulative_tictactoe_run.py` — single-run training / evaluation / interactive human vs AI entry points.
 - `cumulative_tictactoe_hyper_run.py` — hyperparameter grid-search, reproducibility driver, and statistical analysis helpers.
@@ -31,7 +33,7 @@ Recommended Python: **3.8+**
   - Perform the two-heuristic comparison and (optionally) run statistical tests (Shapiro, Levene, $t$ test).
   - Saves aggregate results to `hyper_grid_results.csv` and `hyper_grid_results.json` by default.
 
-  Intended to reproduce the data reported in the manuscript.
+  Intended to reproduce the data reported in the article.
 
 ## Quick usage examples
 
@@ -60,7 +62,7 @@ For quick local tests, edit the top-level constants in `cumulative_tictactoe_hyp
 
 ## License & citation
 
-The code is released under the MIT License. If you use this code or data in this published work, please cite the associated manuscript.
+The code is released under the MIT License. If you use the code or data in your work, please cite the [published article](https://doi.org/10.3390/stats9020028).
 
 ## Contact
 
